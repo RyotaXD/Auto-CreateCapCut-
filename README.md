@@ -2,7 +2,7 @@
 
 # Auto-CreateCapCut
 
-**Tool Termux buat auto create akun CapCut — build rilis terproteksi (native .so)**
+**Tool Termux buat auto create akun CapCut**
 
 ![Platform](https://img.shields.io/badge/Platform-Termux-green)
 ![Arch](https://img.shields.io/badge/Arch-aarch64-blue)
@@ -10,12 +10,6 @@
 ![Build](https://img.shields.io/badge/Build-Protected-red)
 
 </div>
-
-## Fungsi
-
-Tool ini buat **membuat akun CapCut secara otomatis dari Termux**, tanpa perlu buka aplikasinya satu-satu.
-
-Repo ini berisi **build rilis yang sudah diproteksi** — bukan source code. Program utamanya sudah dikompilasi jadi file native `.so` dan isinya terenkripsi di dalam file itu, jadi yang dibagikan di sini memang versi siap pakai, bukan versi yang bisa diedit.
 
 ## Cara Pemakaian
 
@@ -49,8 +43,8 @@ python RunCapcut.py
 
 ```
 Auto-CreateCapCut/
-├── RunCapcut.py   → launcher, file yang dijalankan
-└── RunCapcut.so   → program utama (loader native + payload terenkripsi)
+├── RunCapcut.py   → 
+└── RunCapcut.so   → 
 ```
 
 Alur jalannya:
@@ -75,13 +69,6 @@ Kedua file adalah **satu paket**: harus selalu satu folder, jangan di-rename, ja
 
 Program utama di dalam `.so` sudah terkompilasi penuh; daftar modul internalnya tidak dibuka di build rilis.
 
-> [!WARNING]
-> File `.so` terkunci ke arsitektur dan versi Python persis saat dibuat: **aarch64 + Python 3.14**. Tidak bisa jalan di Python versi lain atau perangkat x86_64 — harus build ulang dari sumbernya.
-
-## Catatan
-
-- Build ini diproteksi pakai **source2-obfuscator** mode `.so --bungkus-so`.
-- Kalau muncul error soal versi Python / arsitektur, berarti Python di Termux kamu beda dari 3.14 — samakan dulu versinya.
 
 ## Author
 
