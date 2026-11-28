@@ -2,14 +2,19 @@
 
 # Auto-CreateCapCut
 
-**Tool auto create akun CapCut**
+**Tool Termux buat auto create akun CapCut — build rilis siap pakai**
 
 ![Platform](https://img.shields.io/badge/Platform-Termux-green)
 ![Arch](https://img.shields.io/badge/Arch-aarch64-blue)
 ![Python](https://img.shields.io/badge/Python-3.14-yellow)
-![Build](https://img.shields.io/badge/Build-Protected-red)
 
 </div>
+
+## Fungsi
+
+Tool ini buat **membuat akun CapCut secara otomatis dari Termux**, tanpa perlu buka aplikasinya satu-satu.
+
+Repo ini berisi **build rilis siap pakai** — bukan source code. Yang dibagikan di sini memang versi final yang tinggal dijalankan.
 
 ## Cara Pemakaian
 
@@ -28,7 +33,7 @@ mv RunCapcut.so RunCapcut.py ~
 cd ~
 ```
 
-3. Jalankan launcher-nya:
+3. Jalankan file-nya:
 
 ```
 python RunCapcut.py
@@ -43,32 +48,18 @@ python RunCapcut.py
 
 ```
 Auto-CreateCapCut/
-├── RunCapcut.py
-└── RunCapcut.so
+├── RunCapcut.py   → file yang dijalankan
+└── RunCapcut.so   → file program utama
 ```
-
-Alur jalannya:
-
-1. `python RunCapcut.py` — launcher manggil modul native `RunCapcut`.
-2. File `.so` itu modul ekstensi Python (entry point `PyInit_RunCapcut`) yang isinya loader native.
-3. Loader mendekripsi payload di memori, lalu fungsi utama program jalan.
 
 Kedua file adalah **satu paket**: harus selalu satu folder, jangan di-rename, jangan diedit. Kalau salah satu hilang atau berubah nama, program tidak jalan.
 
-## Modul & Library
+> [!WARNING]
+> File `.so` terkunci ke arsitektur dan versi Python persis saat dibuat: **aarch64 + Python 3.14**. Tidak bisa jalan di Python versi lain atau di perangkat x86_64.
 
-**Di level launcher (yang kelihatan):**
+## Catatan
 
-- `sys` — modul bawaan Python, dipakai launcher.
-- `RunCapcut` — modul native dari `RunCapcut.so`. Launcher tidak butuh install pip apa pun.
-
-**Library native yang dipakai file `.so`:**
-
-- `libpython3.14.so` — runtime Python 3.14.
-- `libandroid-support.so` dan `libc.so` — runtime bawaan Termux/Android.
-
-Program utama di dalam `.so` sudah terkompilasi penuh; daftar modul internalnya tidak dibuka di build rilis.
-
+- Kalau muncul error soal versi Python / arsitektur, berarti Python di Termux kamu beda dari 3.14 — samakan dulu versinya.
 
 ## Author
 
