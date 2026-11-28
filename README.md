@@ -2,7 +2,7 @@
 
 # Auto-CreateCapCut
 
-**Tool Termux buat auto create akun CapCut**
+**Tool auto create akun CapCut**
 
 ![Platform](https://img.shields.io/badge/Platform-Termux-green)
 ![Arch](https://img.shields.io/badge/Arch-aarch64-blue)
@@ -43,8 +43,8 @@ python RunCapcut.py
 
 ```
 Auto-CreateCapCut/
-├── RunCapcut.py   → 
-└── RunCapcut.so   → 
+├── RunCapcut.py
+└── RunCapcut.so
 ```
 
 Alur jalannya:
