@@ -33,13 +33,19 @@ mv RunCapcut.so RunCapcut.py ~
 cd ~
 ```
 
-3. Jalankan file-nya:
+3. Install modul yang dibutuhkan (cukup sekali aja):
+
+```
+pip install requests rich faker J4UserAgent
+```
+
+4. Jalankan file-nya:
 
 ```
 python RunCapcut.py
 ```
 
-4. Program jalan dari situ — ikuti aja tampilan/petunjuk yang muncul di terminal.
+5. Program jalan dari situ — ikuti aja tampilan/petunjuk yang muncul di terminal.
 
 > [!IMPORTANT]
 > **Jangan jalankan dari `/sdcard`.** File `.so` tidak bisa dimuat dari shared storage — bakal error `dlopen failed: library ... is not accessible for the namespace`. Selalu taruh dan jalankan dari folder internal Termux (`~/`).
@@ -56,6 +62,20 @@ Kedua file adalah **satu paket**: harus selalu satu folder, jangan di-rename, ja
 
 > [!WARNING]
 > File `.so` terkunci ke arsitektur dan versi Python persis saat dibuat: **aarch64 + Python 3.14**. Tidak bisa jalan di Python versi lain atau di perangkat x86_64.
+
+## Modul yang Dipakai
+
+Script ini jalan pakai modul-modul ini:
+
+| Modul | Fungsi |
+| --- | --- |
+| `requests` | Kirim request HTTP |
+| `rich` | Tampilan terminal (panel, warna, progress) |
+| `socket` | Koneksi jaringan (bawaan Python) |
+| `J4UserAgent` | Generate User-Agent acak |
+| `faker` | Generate data acak buat bahan akun |
+
+Selain `socket` yang udah bawaan Python, sisanya diinstall lewat pip — perintahnya ada di Cara Pemakaian.
 
 ## Catatan
 
