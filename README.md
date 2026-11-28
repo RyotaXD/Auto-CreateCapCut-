@@ -75,5 +75,5 @@ Program utama di dalam `.so` sudah terkompilasi penuh; daftar modul internalnya 
 **RyotaXD**
 
 - GitHub: [github.com/RyotaXD](https://github.com/RyotaXD)
-- WhatsApp: [wa.me/6283862743192](https://wa.me/6283862743192)
+- WhatsApp: [wa.me/62895428421402](https://wa.me/62895428421402)
 - Facebook: Page **Dunia Cyber Security**
