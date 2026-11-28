@@ -14,6 +14,9 @@
 
 Tool ini buat **membuat akun CapCut secara otomatis dari Termux**, tanpa perlu buka aplikasinya satu-satu.
 
+> [!NOTE]
+> Akun yang dibuat adalah **akun CapCut biasa (gratis)**, bukan akun CapCut Premium. Tool ini hanya membuat akun — tidak menyediakan, membuka, atau mengaktifkan fitur Premium dalam bentuk apa pun.
+
 Repo ini berisi **build rilis siap pakai** — bukan source code. Yang dibagikan di sini memang versi final yang tinggal dijalankan.
 
 ## Cara Pemakaian
